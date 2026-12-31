@@ -13,10 +13,7 @@
 </div>
 
 ```sh
-git clone https://github.com/alilo68/seo-fanoos.git
-cd seo-fanoos
-npm install
-node bin/seo-fanoos.js example.com --lang fa --html report.html
+npx seo-fanoos example.com --lang fa --html report.html
 ```
 
 <div dir="rtl">

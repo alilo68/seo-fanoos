@@ -9,10 +9,7 @@
 You need Node.js 20.18.1 or newer.
 
 ```sh
-git clone https://github.com/alilo68/seo-fanoos.git
-cd seo-fanoos
-npm install
-node bin/seo-fanoos.js example.com --html report.html
+npx seo-fanoos example.com --html report.html
 ```
 
 For a Persian, right-to-left report add `--lang fa`.
