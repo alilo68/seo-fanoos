@@ -1,0 +1,47 @@
+{
+  "name": "seo-fanoos",
+  "version": "0.1.0",
+  "description": "Crawl a website and get a plain-language SEO and AI-readiness report in English or Persian.",
+  "type": "module",
+  "bin": {
+    "seo-fanoos": "bin/seo-fanoos.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "README.fa.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.18.1"
+  },
+  "keywords": [
+    "seo",
+    "seo-audit",
+    "crawler",
+    "broken-links",
+    "robots-txt",
+    "llms-txt",
+    "structured-data",
+    "persian",
+    "farsi",
+    "rtl",
+    "cli"
+  ],
+  "author": "Ali Lotfinasab",
+  "license": "MIT",
+  "dependencies": {
+    "parse5": "^8.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alilo68/seo-fanoos.git"
+  },
+  "bugs": "https://github.com/alilo68/seo-fanoos/issues",
+  "homepage": "https://github.com/alilo68/seo-fanoos#readme"
+}
